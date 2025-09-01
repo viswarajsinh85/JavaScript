@@ -1,0 +1,24 @@
+<script>
+  class Student {
+    constructor(name, rollno, marks) {
+      this.name = name;
+      this.rollno = rollno;
+      this.marks = marks;
+    }
+  
+    display() {
+      document.write("Name: " + this.name + "<br/>");
+      document.write("Rollno: " + this.rollno + "<br/>");
+      document.write("Marks: " + this.marks + "<br/>");
+    }
+  }
+  
+  var ob1 = new Student("John Doe", 12345, 90);
+  var ob2 = new Student("Jane Doe", 67890, 80);
+  var ob3 = new Student("Mary Doe", 34567, 70);
+  
+  ob1.display();
+  ob2.display();
+  ob3.display();
+  </script>
+  

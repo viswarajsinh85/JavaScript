@@ -1,0 +1,31 @@
+<script>
+    function factorialRecursive(n) {
+      if (n === 0 || n === 1) {
+        return 1;
+      } else {
+        return n * factorialRecursive(n - 1);
+      }
+    }
+    
+    // Test the function
+    const number = prompt("Enter the postive number :");
+    const factorial = factorialRecursive(number);
+    document.write("Factorial of ", number, " : ", factorial);
+    
+
+    document.write("<br >Without rec");
+    function factorialIterative(n) {
+  let factorial = 1;
+
+  for (let i = 2; i <= n; i++) {
+    factorial *= i;
+  }
+
+  return factorial;
+}
+
+// Test the function
+const factoria = factorialIterative(number);
+document.write("Factorial of", number, " : ", factoria);
+
+    </script>

@@ -1,0 +1,17 @@
+<script>
+  function fibonacciWithoutRecursion(n) {
+    var fibArray = [0, 1];
+    for (var i = 2; i <= n; i++) {
+      fibArray[i] = fibArray[i - 1] + fibArray[i - 2];
+    }
+    return fibArray[n];
+  }
+  
+  // Driver code
+  var n = 10;
+  document.write("Fibonacci series without recursion: ");
+  for (var i = 0; i <= n; i++) {
+    document.write(fibonacciWithoutRecursion(i) + " ");
+  }
+  </script>
+  

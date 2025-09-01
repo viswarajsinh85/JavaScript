@@ -1,0 +1,32 @@
+<script>
+  function deleteElement(array, element) {
+    for (var i = 0; i < array.length; i++) {
+      if (array[i] === element) {
+        array.splice(i, 1);
+        break;
+      }
+    }
+  }
+  
+  function addAllValues(array) {
+    var sum = 0;
+    for (var i = 0; i < array.length; i++) {
+      sum += array[i];
+    }
+    return sum;
+  }
+  
+  function printArrayInAscendingOrder(array) {
+    array.sort();
+    for (var i = 0; i < array.length; i++) {
+      document.write(array[i] + "<br/>");
+    }
+  }
+  
+  var array = [1, 2, 3, 4, 5];
+  
+  deleteElement(array, 3);
+  document.write("The sum of the array is: " + addAllValues(array) + "<br/>");
+  printArrayInAscendingOrder(array);
+  </script>
+  

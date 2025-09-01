@@ -1,0 +1,31 @@
+<script>
+    function calculator() {
+      var firstNumber = parseFloat(prompt("Enter the first number: "));
+      var secondNumber = parseFloat(prompt("Enter the second number: "));
+      var operator = prompt("Enter the operator (+, -, *, /, %): ");
+    
+      switch (operator) {
+        case "+":
+          document.write(firstNumber + " + " + secondNumber + " = " + (firstNumber + secondNumber));
+          break;
+        case "-":
+          document.write(firstNumber + " - " + secondNumber + " = " + (firstNumber - secondNumber));
+          break;
+        case "*":
+          document.write(firstNumber + " * " + secondNumber + " = " + (firstNumber * secondNumber));
+          break;
+        case "/":
+          document.write(firstNumber + " / " + secondNumber + " = " + (firstNumber / secondNumber));
+          break;
+        case "%":
+          document.write(firstNumber + " % " + secondNumber + " = " + (firstNumber % secondNumber));
+          break;
+        default:
+          document.write("Invalid operator!");
+          break;
+      }
+    }
+    
+    calculator();
+    </script>
+    

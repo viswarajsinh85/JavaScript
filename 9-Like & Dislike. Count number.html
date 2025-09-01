@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Like & Dislike Counter</title>
+  </head>
+  <body>
+    <h1>Like & Dislike Counter</h1>
+    <button id="likeBtn">Like</button>
+    <button id="dislikeBtn">Dislike</button>
+    <p>Like count: <span id="likeCount">0</span></p>
+    <p>Dislike count: <span id="dislikeCount">0</span></p>
+
+    <script>
+      // Get the like and dislike buttons
+      const likeBtn = document.getElementById('likeBtn');
+      const dislikeBtn = document.getElementById('dislikeBtn');
+
+      // Get the like and dislike count elements
+      const likeCountElement = document.getElementById('likeCount');
+      const dislikeCountElement = document.getElementById('dislikeCount');
+
+      // Initialize the like and dislike counts
+      let likeCount = 0;
+      let dislikeCount = 0;
+
+      // Add event listeners to the buttons
+      likeBtn.addEventListener('click', () => {
+        likeCount++;
+        likeCountElement.textContent = likeCount;
+      });
+
+      dislikeBtn.addEventListener('click', () => {
+        dislikeCount++;
+        dislikeCountElement.textContent = dislikeCount;
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<script>
+  class Animal {
+    constructor(name) {
+      this.name = name;
+    }
+  
+    speak() {
+      return "I am an animal";
+    }
+  }
+  
+  class Dog extends Animal {
+    constructor(name) {
+      super(name);
+    }
+  
+    speak() {
+      return "Woof!";
+    }
+  }
+  
+  class Cat extends Animal {
+    constructor(name) {
+      super(name);
+    }
+  
+    speak() {
+      return "Meow!";
+    }
+  }
+  
+  var animal = new Animal("Animal");
+  var dog = new Dog("Dog");
+  var cat = new Cat("Cat");
+  
+  document.write(animal.speak() + "<br/>");
+  document.write(dog.speak() + "<br/>");
+  document.write(cat.speak() + "<br/>");
+  </script>
+  
